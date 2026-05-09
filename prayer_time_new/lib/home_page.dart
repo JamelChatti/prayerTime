@@ -83,7 +83,7 @@ class _HomePageState extends State<HomePage> {
                     NearMasjids(),
                     const FavoriteMasjid(),
                     CurrentMasjidIquama(),
-                    QuiblaDirection(),
+                   // QuiblaDirection(),
                     CitySearchScreen(),
                   ],
                 ),

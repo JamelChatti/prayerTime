@@ -29,8 +29,8 @@ class _DateHijriArabicState extends State<DateHijriArabic> {
   Widget build(BuildContext context) {
     // Obtenir la date hijri actuelle
 
-    return MaterialApp(
-      home: Scaffold(
+    return
+       Scaffold(
         appBar: AppBar(
           title: const Text('Date hijri'),
         ),
@@ -44,7 +44,7 @@ class _DateHijriArabicState extends State<DateHijriArabic> {
             ),
           ),
         ),
-      ),
+
     );
   }
 

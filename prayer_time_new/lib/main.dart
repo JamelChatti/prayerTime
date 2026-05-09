@@ -7,17 +7,16 @@ import 'package:adhan/adhan.dart';
 import 'package:country_code_picker/country_localizations.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:get/get.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:prayertime/common/prayer_times.dart';
-import 'package:prayertime/common/utils.dart';
 import 'package:prayertime/landing_page.dart';
 import 'package:prayertime/location/location.dart';
 import 'package:prayertime/login/firebase_options.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:timezone/data/latest.dart' as tz;
-import 'package:flutter_localizations/flutter_localizations.dart';
 PrayerTimesManager prayerTimesManager = PrayerTimesManager();
 
 
@@ -137,18 +136,10 @@ class MyApp extends StatelessWidget {
     return GetMaterialApp(
       title: 'اقامة',
       theme: ThemeData(
-        tabBarTheme: const TabBarTheme(
-        labelColor: Colors.indigo
+        // REMPLACE TabBarTheme PAR TabBarThemeData
+        tabBarTheme: const TabBarThemeData(
+          labelColor: Colors.indigo,
         ),
-        // This is the theme of your application.
-        //
-        // Try running your application with "flutter run". You'll see the
-        // application has a blue toolbar. Then, without quitting the app, try
-        // changing the primarySwatch below to Colors.green and then invoke
-        // "hot reload" (press "r" in the console where you ran "flutter run",
-        // or simply save your changes to "hot reload" in a Flutter IDE).
-        // Notice that the counter didn't reset back to zero; the application
-        // is not restarted.
         primarySwatch: Colors.indigo,
       ),
       debugShowCheckedModeBanner: false,

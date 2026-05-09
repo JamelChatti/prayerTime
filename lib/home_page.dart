@@ -21,7 +21,7 @@ import 'package:prayertime/views/tab_views/quibla/qibla_direction.dart';
 
 const _kPages = <String, IconData>{
   '': Icons.search,
-  'mosqu': Icons.mosque,
+  'mosquée': Icons.mosque,
   'iqama': Icons.more_time,
   'quibla': LineIcons.kaaba,
   'localité': Icons.location_on,
@@ -96,11 +96,6 @@ class _HomePageState extends State<HomePage> {
           const <int, dynamic>{3: ''},
           style: TabStyle.reactCircle,
           items: <TabItem>[
-            //   TabItem(icon: Icons.location_on, title: AppLocalizations.of(context)!.proximity),
-            //   TabItem(icon: Icons.mosque,, title: AppLocalizations.of(context)!.favorite),
-            //   TabItem(icon: Icons.more_time, title:AppLocalizations.of(context)!.iqama ),
-            //   TabItem(icon: LineIcons.kaaba, title: AppLocalizations.of(context)!.quibla),
-            //   TabItem(icon: Icons.people, title: AppLocalizations.of(context)!.city),
             for (final entry in _kPages.entries)
               TabItem(icon: entry.value, title: entry.key),
           ],

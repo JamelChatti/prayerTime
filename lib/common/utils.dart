@@ -1,13 +1,10 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:adhan/adhan.dart';
 import 'package:flutter/material.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:hijri/hijri_calendar.dart';
-import 'package:prayertime/common/masjid.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 import 'package:http/http.dart' as http;
 
 class UtilsMasjid {

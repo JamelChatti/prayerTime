@@ -1,0 +1,15 @@
+{
+  "ar": [
+    "countrySelection",
+    "region",
+    "currentLocation",
+    "lastKnownLocation"
+  ],
+
+  "fr": [
+    "countrySelection",
+    "region",
+    "currentLocation",
+    "lastKnownLocation"
+  ]
+}

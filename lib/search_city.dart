@@ -468,25 +468,6 @@ import 'package:flutter/material.dart';
 import 'package:geolocator/geolocator.dart';
 import 'package:country_code_picker/country_code_picker.dart';
 
-void main() {
-  runApp(const MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Localisation',
-      theme: ThemeData(
-        primarySwatch: Colors.blue,
-      ),
-      home: const GeolocatorPage(),
-    );
-  }
-}
-
 class GeolocatorPage extends StatefulWidget {
   const GeolocatorPage({super.key});
 
