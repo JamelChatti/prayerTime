@@ -5,21 +5,21 @@ publish_to: 'none'
 version: 1.0.0+9
 
 environment:
-  sdk: ">=2.17.6 <3.0.0"
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:
     sdk: flutter
   flutter_localizations:
     sdk: flutter
-  intl: ^0.19.0
+  intl: ^0.20.2
   adhan: ^2.0.0
   flutter_google_places: ^0.3.0
   location: ^5.0.3
   adhan_dart: ^1.0.8
   timezone: ^0.9.0
   geolocator: ^10.1.0
-  shared_preferences: ^2.0.15
+  shared_preferences: ^2.0.11
   email_validator: ^2.0.1
   datetime_picker_formfield: ^2.0.0
   fluttertoast: ^8.0.9
@@ -27,7 +27,7 @@ dependencies:
   awesome_dialog: ^3.0.2
   geocoding: ^2.0.5
   country_state_city_picker: ^1.2.8
-  image_picker: ^1.0.7
+  image_picker: ^0.8.5+3
   progress_state_button: ^1.0.4
   flutter_native_splash: ^2.2.7
   hidable: ^1.0.3
@@ -60,12 +60,15 @@ dependencies:
   wakelock: ^0.6.2
   country_pickers: ^2.0.0
   home_widget: ^0.4.1
-  workmanager: ^0.5.0
+  # workmanager >=0.9 exige Flutter SDK >=3.32 (incompatible avec Flutter 3.29.x)
+  workmanager: ">=0.5.2 <0.9.0"
   maps_launcher: ^2.2.0
   android_alarm_manager_plus: ^3.0.4
   pointer_interceptor: ^1.0.0
   country_code_picker: ^2.0.2
-
+  flutter_local_notifications: ^17.2.3
+  path_provider: ^2.0.2
+  url_launcher: ^6.0.9
 
 dev_dependencies:
   flutter_test:
@@ -86,8 +89,7 @@ dependency_overrides:
 
 flutter:
   uses-material-design: true
-  generate: true  # <-- Ajoutez cette ligne
-
+  generate: true  # <-- Add this line for localization generation
 
   assets:
     - images/
@@ -107,3 +109,9 @@ flutter_icons:
 flutter_native_splash:
   color: "#ffffff"
   image: "images/logoPt.png"
+
+# Localization settings (moved outside the flutter section)
+l10n:
+  arb-dir: lib/l10n/arb  # <-- Correct path to the ARB directory
+  template-arb-file: lib/l10n/arb/intl_en.arb  # <-- Make sure this file exists
+  output-localization-file: app_localizations.dart
